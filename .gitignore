@@ -1,0 +1,40 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Training outputs (reproducible, kept out to keep the repo small)
+*.pth
+*.pt
+*.npy
+*.npz
+*.log
+test_output/
+Experiment*/
+runs/
+figures/
+
+# Build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.aux
+*.toc
+*.out
+*.synctex.gz
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Environment
+.venv/
+venv/
+env/
+.env
